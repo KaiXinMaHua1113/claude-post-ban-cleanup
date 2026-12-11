@@ -37,7 +37,7 @@
 > 因严格控制质量，成本较高，不能和市面上低价操作相比。目前只办理 **Max / Ultra 成品号**，不做 Pro。
 >
 > <p align="center">
->   <strong>微信号联系：<code>25857225</code></strong>
+>   <strong>微信号联系：<span style="color: #e60000; font-size: 1.5em;">25857225</span></strong>
 > </p>
 
 
