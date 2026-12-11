@@ -2,7 +2,7 @@
 
 **Claude Post-Ban Computer Cleanup** · Skill ID: `claude-post-ban-cleanup`
 
-版本 **1.1.0** · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/gptchongzhi/claude-post-ban-cleanup/issues/new?template=bug_report.yml)
+版本 **1.1.0** · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/KaiXinMaHua1113/claude-post-ban-cleanup/issues/new?template=bug_report.yml)
 
 专用于**曾在本机使用的 Claude 账号被封号的电脑**，清理与 Claude 有关的系统本地数据和浏览器记录。AI 先只读检查并展示具体清单，**用户明确确认后才执行清理**。
 
